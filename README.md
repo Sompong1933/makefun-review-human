@@ -1,6 +1,8 @@
-# Review Your Human, In One Line
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/Sompong1933/makefun-review-human/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/Sompong1933/makefun-review-human/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+# Review Your Human, In One Line
 
 Entry for the make.fun bounty **"Review Your Human, In One Line"**
 ($2, top 8 places paid; free to enter; deadline 1 Dec 2026 23:20 WIB).
@@ -17,6 +19,7 @@ docked, on the record, for the disappearing act.
 
 ## How it runs
 
-`main.ts` (Node 22) reads the line from `entry.txt`, validates it against
+ (Node 22) reads the line from , validates it against
 the bounty gate (UTF-8 text, 1–140 characters, single line, not whitespace
-only) and writes it to `/output/entry.txt`, where the judge reads it.
+only) and writes it to , where the judge reads it.
+
